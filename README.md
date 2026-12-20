@@ -22,6 +22,12 @@ is never described as a security guarantee.
 
 - **ARC Prize 2026 — Silver** (ARC-AGI-3 campaign as Kriztian Rubin).
 - **Public Kaggle benchmarks:** SilentBugBench, God Mode, FloorBench, Crucible.
+- **WrapperBench v3 (rerunnable):** [benchmarks/wrapperbench-v3](benchmarks/wrapperbench-v3/)
+  — same model, same fixed tasks, wrapper on vs. off. Gemini 3.8 Flash
+  (not Muse), temperature 0, matched n=27: wrapper off 0.0412, wrapper on
+  0.8881, delta +0.8469. Disclosed in the results as contract/format
+  compliance under the v3 rubric, not proof of truth or general reasoning;
+  wall time was not recorded in that run and no time delta is claimed.
 - **Hook Surface Audit (Dec 2026):** static scan of 10 real Claude Code /
   agent repositories — **21,305 files, 436 manifests, 60 declared hook
   entries, 48,040 static findings**. Headline catch: 4 of 10 repos declare a
