@@ -1,10 +1,10 @@
-# MOSAIX
+# mosaic⁹
 
 > **I sell the catch, not the shine. I build the test, the orchestrator watches,
 > the verifier enforces the value, and I kill the bad deal before anyone pays.**
 > — Christian Rubin (Abraxas)
 
-MOSAIX is an agent-evaluation discipline: wrappers, harnesses, and benchmarks
+mosaic⁹ is an agent-evaluation discipline: wrappers, harnesses, and benchmarks
 that measure whether an AI agent actually did the work — with evidence, not
 vibes. Every claim carries its artifact. Every number carries its log.
 Offline numbers are never compared to leaderboard numbers. A preview is not
